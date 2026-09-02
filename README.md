@@ -78,4 +78,4 @@ The dataset comprises **44,109 tweets** categorized into 3 distinct classes. To 
 ---
 
 ## 🎓 About
-This project was developed as part of a University Masters Project (CO4804). 
+This project was developed as part of a University Masters Project. 
